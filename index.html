@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Something Special</title>
+    <style>
+        body {
+            background-color: #ffebee;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+        .login-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 20px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+        h2 { color: #e91e63; }
+        input {
+            padding: 10px;
+            width: 80%;
+            border: 2px solid #fce4ec;
+            border-radius: 10px;
+            outline: none;
+            margin-bottom: 1rem;
+        }
+        button {
+            background-color: #e91e63;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 10px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+        button:hover { background-color: #c2185b; }
+        #error-msg { color: red; font-size: 0.8rem; margin-top: 10px; display: none; }
+    </style>
+</head>
+<body>
+
+    <div class="login-card">
+        <h2>🔒 For Her Eyes Only</h2>
+        <p>Please enter password :) :</p>
+        <input type="password" id="passwordInput" placeholder="Enter password...">
+        <br>
+        <button onclick="checkPassword()">Unlock</button>
+        <p id="error-msg">Incorrect password. Try again! ❤️</p>
+    </div>
+
+    <script>
+        function checkPassword() {
+            const password = document.getElementById('passwordInput').value;
+            // SET YOUR PASSWORD HERE
+            const correctPassword = "FormygirlSurbhi"; 
+
+            if (password === correctPassword) {
+                window.location.href = "main.html"; // Redirects to the main page
+            } else {
+                document.getElementById('error-msg').style.display = 'block';
+            }
+        }
+    </script>
+</body>
+</html>
